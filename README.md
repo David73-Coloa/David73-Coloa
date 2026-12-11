@@ -1,8 +1,8 @@
-\<h1 align="center">Olá! Eu sou David 👋\</h1>
+<h1 align="center">Olá! Eu sou David 👋\</h1>
 
-\<p align="center">
+<p align="center">
 &#x20; Estudante de programação | Interessado em matemática, tecnologia e computação.
-\</p>
+</p>
 
 ---
 
