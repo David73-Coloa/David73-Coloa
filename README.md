@@ -1,4 +1,4 @@
-<h1 align="center">Olá! Eu sou David 👋\</h1>
+<h1 align="center">Olá! Eu sou David 👋</h1>
 
 <p align="center">
 &#x20; Estudante de programação | Interessado em matemática, tecnologia e computação.
@@ -39,10 +39,6 @@ Atualmente, estou ampliando meus conhecimentos por meio de estudos e projetos pr
 | [Linear Systems](https://github.com/David73-Coloa/linear_systems)              | Projeto relacionado a sistemas lineares.                         |
 | [SFML Cube Rotation](https://github.com/David73-Coloa/sfml_cube_rotation)      | Rotação de cubo utilizando SFML.                                 |
 | [Formulário com Validação](https://github.com/David73-Coloa/trilhas_desafio_2) | Projeto de desenvolvimento Front-end com HTML, CSS e JavaScript. |
-
-## 📊 Estatísticas do GitHub
-
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=David73-Coloa&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
 
 ## 🌐 Links para me conhecer
 
