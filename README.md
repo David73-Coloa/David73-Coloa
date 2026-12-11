@@ -26,9 +26,9 @@ Atualmente, estou ampliando meus conhecimentos por meio de estudos e projetos pr
 
 ## 💻 Tecnologias e ferramentas
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,python,c,cpp,cs,html,css,js,bash,linux,neovim,arduino,haskell,lua](https://skillicons.dev/icons?i=git,github,python,c,cpp,cs,html,css,js,bash,linux,neovim,arduino,haskell,lua)" />
-\</p>
+<p align="center">
+&#x20; <img src="https://skillicons.dev/icons?i=git,github,python,c,cpp,cs,html,css,js,bash,linux,neovim,arduino,lua/>
+</p>
 
 ## 🚀 Projetos em destaque
 
@@ -42,23 +42,10 @@ Atualmente, estou ampliando meus conhecimentos por meio de estudos e projetos pr
 
 ## 📊 Estatísticas do GitHub
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=David73-Coloa&show_icons=true&theme=dark&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=David73-Coloa\&show_icons=true\&theme=dark\&include_all_commits=true\&count_private=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=David73-Coloa&layout=compact&theme=dark&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=David73-Coloa\&layout=compact\&theme=dark\&langs_count=8)" />
-\</p>
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=David73-Coloa&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
 
-## 🌐 Onde me encontrar
+## 🌐 Links para me conhecer
 
-\<p align="center">   \<a href="[https://github.com/David73-Coloa](https://github.com/David73-Coloa)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://t.me/Kimenjss](https://t.me/Kimenjss)">     \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" />   \</a>   \<a href="[https://david73-coloa.github.io/trilhas_projetos/](https://david73-coloa.github.io/trilhas_projetos/)">     \<img src="[https://img.shields.io/badge/Portfólio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfólio-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; Sempre aprendendo, experimentando e descobrindo coisas novas.
-\</p>
-
-<h2>Você pode entrar em contato comigo em:</h2>
-<a href="https://t.me/Kimenjss/">
-  <img width="35" src="https://telegram.org/img/t_logo.png" alt="Ícone do Telegram"/>
-</a>
-<br></br>
+- **GitHub:** [David73-Coloa](https://github.com/David73-Coloa)
+- **Telegram:** [@Kimenjss](https://t.me/Kimenjss)
+- **Portfólio:** [Acessar meu portfólio](https://david73-coloa.github.io/trilhas_projetos/)
