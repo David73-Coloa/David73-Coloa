@@ -26,8 +26,8 @@ Atualmente, estou ampliando meus conhecimentos por meio de estudos e projetos pr
 
 ## 💻 Tecnologias e ferramentas
 
-<p> align="center"> 
-  <img src="https://skillicons.dev/icons?i=git,github,python,c,cpp,cs,html,css,js,bash,linux,neovim,arduino,lua/>
+<p align="center"> 
+  <img src="https://skillicons.dev/icons?i=git,github,python,c,cpp,cs,html,css,js,bash,linux,neovim,arduino,lua" />
 </p>
 
 ## 🚀 Projetos em destaque
